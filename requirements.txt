@@ -1,0 +1,10 @@
+s3fs
+apache-airflow==2.7.3
+apache-airflow-providers-amazon==8.1.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+boto3>=1.26.0
+yfinance
+pandas
+fredapi
+transformers

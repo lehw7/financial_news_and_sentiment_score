@@ -1,0 +1,13 @@
+# ignore secret
+config/azure_env.env
+.env
+
+# python
+__pycache__/
+*.pyc
+
+# jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
